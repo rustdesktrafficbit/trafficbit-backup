@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacidade — Trafficbit Backup</title>
+<style>body{font:17px/1.65 system-ui,sans-serif;max-width:760px;margin:64px auto;padding:0 24px;color:#182235;background:#f6f8fb}main{background:white;padding:32px;border:1px solid #dce3ed;border-radius:16px}h1{line-height:1.2}h2{font-size:21px;margin-top:28px}a{color:#2456ae}</style>
+<main>
+<h1>Política de privacidade — Trafficbit Backup</h1>
+<p>Atualizada em 7 de dezembro de 2026. Esta descrição se aplica à integração de backup do servidor RustDesk Trafficbit com o Google Drive. A integração está em desenvolvimento; backup, retenção e recuperação precisam ser configurados e validados pelo responsável antes do uso operacional.</p>
+<h2>Finalidade e acesso ao Google Drive</h2>
+<p>O aplicativo destina-se a criar, consultar, verificar e recuperar backups autorizados dos bancos e configurações do servidor. Solicita a permissão <code>drive.file</code>, que permite acessar os arquivos e pastas criados pelo aplicativo, incluindo sua listagem, leitura, gravação e exclusão. Não solicita permissão geral de acesso aos demais arquivos do Drive.</p>
+<h2>Dados envolvidos</h2>
+<p>Os backups podem conter inventário de computadores, contas e permissões do painel, registros administrativos, configurações dos serviços e chaves necessárias à recuperação. Esses dados são enviados ao Drive em formato criptografado pelo Restic. O Rclone utiliza credenciais OAuth para autorizar as transferências. Essas credenciais não substituem a chave de descriptografia dos backups.</p>
+<h2>Armazenamento e destinatários</h2>
+<p>Os backups ficam na conta Google Drive autorizada pelo responsável. O servidor mantém credenciais e arquivos temporários necessários à operação, com acesso restrito. O Google processa os dados de acordo com os termos e políticas aplicáveis ao serviço Drive. A integração não tem finalidade de publicidade, venda de dados ou treinamento de modelos de inteligência artificial.</p>
+<h2>Retenção e exclusão</h2>
+<p>A política de retenção será configurada pelo administrador. A exclusão de snapshots e a liberação do espaço correspondente dependem das rotinas de manutenção do repositório Restic. Excluir manualmente partes de um repositório no Drive pode impedir a restauração de outros backups. Não há prazo de retenção operacional definido nesta versão.</p>
+<h2>Controle e revogação</h2>
+<p>O titular pode revogar o acesso do aplicativo nas conexões de terceiros da conta Google. A revogação interrompe o acesso futuro autorizado por essas credenciais e não exclui automaticamente os backups existentes. O responsável deve preservar uma cópia segura da chave de recuperação fora do servidor: perder essa chave pode tornar os backups inutilizáveis.</p>
+<h2>Esta página pública</h2>
+<p>Esta página não contém formulários, scripts de análise ou credenciais. A hospedagem GitHub Pages pode processar dados técnicos de acesso conforme sua própria política de privacidade.</p>
+<h2>Contato</h2>
+<p>Dúvidas e solicitações: <a href="mailto:rustdesktrafficbit@gmail.com">rustdesktrafficbit@gmail.com</a>. O responsável pela conta e pelo servidor administra o acesso e a recuperação dos backups.</p>
+<p><a href="index.html">Voltar à apresentação do aplicativo</a></p>
+</main>
+</html>
